@@ -1,0 +1,1 @@
+{"version":3,"file":"frontend.d.ts","sourceRoot":"","sources":["../../src/agents/frontend.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,IAAI,EAAE,aAAa,EAAE,MAAM,UAAU,CAAC;AAI/C,qBAAa,aAAa;IAClB,YAAY,CAAC,KAAK,EAAE,IAAI,EAAE,GAAG,OAAO,CAAC,aAAa,CAAC,UAAU,CAAC,CAAC;CAyBtE"}

@@ -1,0 +1,4 @@
+2025-10-30T07:19:31.649Z [INFO]: Server running on port 5000
+2025-10-30T07:19:39.752Z [INFO]: Server running on port 5000
+2025-10-30T07:29:25.012Z [INFO]: Server running on port 5000
+2025-10-30T07:29:55.001Z [ERROR]: MongoDB connection error: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
